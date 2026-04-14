@@ -1,0 +1,16 @@
+{
+  "name": "alumni",
+  "version": "1.0.0",
+  "description": "",
+  "main": "alumni.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1"
+  }
+}
